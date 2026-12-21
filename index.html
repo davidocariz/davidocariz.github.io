@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Ocariz | IT Systems, Cybersecurity, Network Engineering</title>
+<meta name="claude:search" content="A one-page personal portfolio styled like a 1985 mainframe terminal main menu: royal blue screen, white and cyan monospace text, double-line panels and a numbered menu with a blinking selection cursor. Visitors pick a section to read projects, a skills table, certifications, education and a service record. In light mode it looks like green-bar computer printout paper.">
+<meta name="description" content="Portfolio of David Ocariz: U.S. Coast Guard veteran and Cal State LA B.S. Computer Information Systems graduate (Magna Cum Laude) seeking entry-level IT systems, cybersecurity and network engineering roles. CompTIA Security+.">
+<meta name="color-scheme" content="dark light">
+<!-- Bootstrap 5 grid only, local copy (no CDN) -->
+<link rel="stylesheet" href="css/bootstrap-grid.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main">
+
+<!-- ===================================================================
+     ===== HOME (#home) =====
+     Five-second rule: name, roles, degree, top certs, résumé on first screen.
+     =================================================================== -->
+<section class="home wrap" id="home" aria-labelledby="home-title">
+  <div class="row g-4 home-top">
+    <div class="col-12 col-sm-4 col-md-3">
+      <img class="headshot" src="images/headshot.jpg" width="480" height="480" alt="Headshot of David Ocariz">
+    </div>
+    <div class="col-12 col-sm-8 col-md-9">
+      <h1 id="home-title">Hi, I'm David Ocariz</h1>
+      <p class="sub">U.S. Coast Guard veteran &middot; Los Angeles, CA</p>
+      <ul class="info">
+        <li>Seeking entry-level IT Systems Administration, Cybersecurity and Network Engineering roles</li>
+        <li>B.S. Computer Information Systems, Cal State LA, Magna Cum Laude (2026)</li>
+        <li>CompTIA Security+ &middot; Google Cybersecurity Professional Certificate</li>
+      </ul>
+      <!-- RÉSUMÉ: replace resume/David-Ocariz-Resume.pdf to update it -->
+      <a class="btn-resume" href="resume/David-Ocariz-Resume.pdf" type="application/pdf">&#9660; Download r&eacute;sum&eacute; (PDF)</a>
+    </div>
+  </div>
+
+  <!-- ===== COMPONENT: MENU ===== -->
+  <nav class="menu" aria-labelledby="menu-title">
+    <span class="panel-title" id="menu-title">Main Menu</span>
+    <ul class="opts">
+      <li><a class="opt" href="#about"><b>1.</b> About</a></li>
+      <li><a class="opt" href="#projects"><b>2.</b> Projects</a></li>
+      <li><a class="opt" href="#skills"><b>3.</b> Skills &amp; Certs</a></li>
+      <li><a class="opt" href="#education"><b>4.</b> Education &amp; Training</a></li>
+      <li><a class="opt" href="#experience"><b>5.</b> Experience</a></li>
+      <li><a class="opt" href="#service"><b>6.</b> Service Record</a></li>
+      <li><a class="opt" href="#contact"><b>7.</b> Contact</a></li>
+    </ul>
+    <p class="prompt" aria-hidden="true">Selection number: <span class="cursor"></span></p>
+  </nav>
+</section>
+
+<!-- ===================================================================
+     ===== ABOUT (#about) =====
+     Bio must not mention the home lab until that section is live.
+     =================================================================== -->
+<section class="wrap" id="about" aria-labelledby="about-title">
+  <header class="sec-head">
+    <h2 id="about-title"><span class="num">1.</span> About</h2>
+    <a class="back" href="#home">F3 = Main menu</a>
+  </header>
+  <p class="lead">I'm a U.S. Coast Guard veteran and a Magna Cum Laude graduate of Cal State LA's B.S. in Computer Information Systems (2026), looking for an entry-level role in IT/systems administration, cybersecurity, or network engineering. I hold CompTIA Security+ and the Google Cybersecurity Professional Certificate, and I've designed a four-wing campus network and built a two-site routed network with VLANs in Cisco Packet Tracer. Eight years in the Coast Guard taught me to follow procedure, keep critical supplies accounted for, and keep supporting the crew when the mission can't stop.</p>
+</section>
+
+<!-- ===================================================================
+     ===== PROJECTS (#projects) =====
+     Each card: Problem / Environment & Tools / Actions / Outcome.
+     First person, my exact role, only claims a file backs.
+     =================================================================== -->
+<section class="wrap" id="projects" aria-labelledby="projects-title">
+  <header class="sec-head">
+    <h2 id="projects-title"><span class="num">2.</span> Projects</h2>
+    <a class="back" href="#home">F3 = Main menu</a>
+  </header>
+
+  <!-- ===== PROJECT 01: King Hall network design ===== -->
+  <article class="panel" aria-labelledby="p1-title">
+    <span class="panel-title">Project 01</span>
+    <h3 id="p1-title">Network design proposal: CSULA King Hall, 3rd floor</h3>
+    <p class="meta">CIS 4840 &middot; Cal State LA &middot; Apr to Aug 2025 &middot; Team of 4 &middot; My role: Network Engineer</p>
+    <div class="row g-4">
+      <div class="col-12 col-lg-7">
+        <div class="field">
+          <h4>Problem / objective</h4>
+          <p>Answer a Request for Proposal with a $1.9M wired and wireless network design for the 3rd floor of King Hall: 4 wings of classrooms, offices and a computer lab, plus a core equipment room.</p>
+        </div>
+        <div class="field">
+          <h4>Technical actions (my part)</h4>
+          <ul>
+            <li>I designed the high-level and logical network diagrams: campus network to firewall, core router and core switch, with fiber trunks out to a distribution switch in each wing.</li>
+            <li>I wrote the appendix. Teammates covered the schedule and contract terms, goals, scope and budget, and the needs analysis.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-12 col-lg-5">
+        <div class="field">
+          <h4>Environment &amp; tools</h4>
+          <ul class="chips">
+            <li>Core / distribution / access design</li><li>30 switches</li><li>50 access points</li><li>Firewall</li>
+            <li>OM4 fiber</li><li>Cat6A</li><li>PoE</li><li>UPS</li>
+          </ul>
+        </div>
+        <div class="field">
+          <h4>Outcome / key takeaway</h4>
+          <p>A complete $1.9M proposal covering 4 wings and a core equipment room. What I learned: a design is a set of drawings other people build from, so every device count and cable type has to match across the diagrams and the budget.</p>
+        </div>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-12 col-md-6">
+        <figure class="fig">
+          <a href="images/kinghall-logical.jpg"><img src="images/kinghall-logical.jpg" width="1001" height="798" loading="lazy" alt="Logical design diagram: CSULA network to firewall, core router and core switch, with fiber trunks to distribution switches in wings A, B, C and D, each serving a workstation, phone, access point, printer and CCTV camera."></a>
+          <figcaption>Logical network diagram (designed by me).</figcaption>
+        </figure>
+      </div>
+      <div class="col-12 col-md-6">
+        <figure class="fig">
+          <a href="images/kinghall-classroom.jpg"><img src="images/kinghall-classroom.jpg" width="987" height="812" loading="lazy" alt="Classroom and equipment room diagram: firewall, core router, main UPS and core switch in the equipment room, OM4 fiber to a distribution switch, and Cat6A runs to each seat of a 36-student classroom."></a>
+          <figcaption>Classroom and equipment-room layout (drawn by me).</figcaption>
+        </figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== PROJECT 02: Cisco Packet Tracer two-site topology ===== -->
+  <article class="panel" aria-labelledby="p2-title">
+    <span class="panel-title">Project 02</span>
+    <h3 id="p2-title">Two-site routed network: Cisco Networking Level 2 final</h3>
+    <p class="meta">Cisco Networking Level 2 (CCNA coursework) &middot; AAA Institute &middot; Oct 2026 &middot; Cisco Packet Tracer</p>
+    <div class="row g-4">
+      <div class="col-12 col-lg-7">
+        <div class="field">
+          <h4>Problem / objective</h4>
+          <p>Build two sites, each with its own LAN, joined across a routed WAN, as the course final.</p>
+        </div>
+        <div class="field">
+          <h4>Technical actions</h4>
+          <ul>
+            <li>I planned VLSM addressing sized to each segment: VLAN 1 as a /29 (5 hosts), VLAN 10 as a /26 (50 hosts), VLAN 100 as a /21 (2,000 hosts), /30 point-to-point links, and larger blocks for the WAN segments.</li>
+            <li>I calculated the network, broadcast and usable range of every subnet and documented them on the diagram.</li>
+            <li>I built the topology with trunk links between switches and serial WAN links between routers.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-12 col-lg-5">
+        <div class="field">
+          <h4>Environment &amp; tools</h4>
+          <ul class="chips">
+            <li>Cisco Packet Tracer</li><li>8&times; Cisco 2621XM routers</li><li>Serial WAN links</li>
+            <li>4&times; Catalyst 2960 switches</li><li>Trunk links</li><li>VLANs 1, 10, 100</li><li>VLSM</li>
+          </ul>
+        </div>
+        <div class="field">
+          <h4>Outcome / key takeaway</h4>
+          <p>A two-site topology with fully documented addressing. What I learned: sizing subnets to real host counts first keeps the address plan clean as the network grows.</p>
+        </div>
+      </div>
+    </div>
+    <figure class="fig">
+      <a href="images/packet-tracer-topology.png"><img src="images/packet-tracer-topology.png" width="1236" height="661" loading="lazy" alt="Cisco Packet Tracer topology: routers joined by serial WAN links, switches with trunk links, and laptops in VLANs 1, 10 and 100, with each subnet's network, broadcast and usable range written beside it."></a>
+      <figcaption>Final topology in Cisco Packet Tracer, with my addressing notes.</figcaption>
+    </figure>
+  </article>
+
+  <!-- ===== PROJECT 03: HIPAA data classification ===== -->
+  <article class="panel" aria-labelledby="p3-title">
+    <span class="panel-title">Project 03</span>
+    <h3 id="p3-title">HIPAA data classification system: CareAtHome Home Healthcare</h3>
+    <p class="meta">CIS 4880 Information Security &middot; Cal State LA &middot; May 2026 &middot; Team of 2, with Gian Carlo Gudino</p>
+    <div class="row g-4">
+      <div class="col-12 col-lg-7">
+        <div class="field">
+          <h4>Problem / objective</h4>
+          <p>A home-healthcare company handles patient health records, billing and HR data with no consistent way to decide what needs the strongest protection.</p>
+        </div>
+        <div class="field">
+          <h4>Technical actions</h4>
+          <ul>
+            <li>We mapped the company's data into 17 entities linking clinical, financial, HR and operational records.</li>
+            <li>We designed a four-tier scheme (Confidential, Private, Internal, Public) and classified every data type with a justification and sensitivity rating.</li>
+            <li>We wrote a classification policy covering storage, transmission and disposal.</li>
+            <li>We built a HIPAA-aligned controls matrix: role-based access control, MFA for patient health information, AES-256 at rest, TLS 1.2+ in transit, and NIST 800-88 disposal.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-12 col-lg-5">
+        <div class="field">
+          <h4>Environment &amp; tools</h4>
+          <ul class="chips">
+            <li>HIPAA Security Rule (45 CFR &sect;164.312)</li><li>NIST SP 800-60</li><li>NIST SP 800-88</li><li>draw.io (ER model)</li>
+          </ul>
+        </div>
+        <div class="field">
+          <h4>Outcome / key takeaway</h4>
+          <p>A policy-ready framework mapped to HIPAA safeguards. What I learned: controls stick when they match the data's real sensitivity, so classify first, then protect.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== PROJECT 04: Business continuity plan (edX) =====
+       Open item: which sections I wrote. Keep "as a team" wording until confirmed. -->
+  <article class="panel" aria-labelledby="p4-title">
+    <span class="panel-title">Project 04</span>
+    <h3 id="p4-title">Business continuity plan: edX</h3>
+    <p class="meta">CIS 4900 Capstone &middot; Cal State LA &middot; Sep 2025 &middot; Team project</p>
+    <div class="row g-4">
+      <div class="col-12 col-lg-7">
+        <div class="field">
+          <h4>Problem / objective</h4>
+          <p>Build a business continuity plan for edX, an online learning platform exposed to DDoS, phishing, spyware and data-tampering risks across a global user base.</p>
+        </div>
+        <div class="field">
+          <h4>Technical actions (as a team)</h4>
+          <ul>
+            <li>We assessed 5 threat categories, rating each by probability, impact and risk priority.</li>
+            <li>We set recovery goals (RTO and RPO) for critical business functions, such as 1 to 4 hours for user authentication systems.</li>
+            <li>We wrote plan activation, communication and resumption procedures.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-12 col-lg-5">
+        <div class="field">
+          <h4>Environment &amp; tools</h4>
+          <ul class="chips">
+            <li>SWOT analysis</li><li>Business impact analysis (BIA)</li><li>Risk scoring</li><li>RTO / RPO</li><li>NIST SP 800-61</li>
+          </ul>
+        </div>
+        <div class="field">
+          <h4>Outcome / key takeaway</h4>
+          <p>A 50+ page continuity plan. What I learned: recovery targets come from business impact, not from IT preference.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== PROJECT 05: Discovering DTLA team website ===== -->
+  <article class="panel" aria-labelledby="p5-title">
+    <span class="panel-title">Project 05 &middot; Also built</span>
+    <h3 id="p5-title">Discovering DTLA team website</h3>
+    <p class="meta">CIS 3610 Web Design and Development &middot; Cal State LA &middot; Spring 2026 &middot; Team project</p>
+    <div class="field">
+      <h4>My part</h4>
+      <p>I wrote the site's narrative and all of the buildings content. The repository is owned by a teammate.</p>
+    </div>
+    <div class="field">
+      <h4>Environment &amp; tools</h4>
+      <ul class="chips"><li>HTML</li><li>CSS</li></ul>
+    </div>
+    <p class="small link-out"><a href="https://github.com/colton-reynolds/Discovering-DTLA">View the team repository on GitHub</a></p>
+  </article>
+
+</section>
+
+<!-- ===================================================================
+     ===== SKILLS & CERTS (#skills) =====
+     Every skill ties to a cert, course or project.
+     Every cert: issuer, date earned, verification link.
+     =================================================================== -->
+<section class="wrap" id="skills" aria-labelledby="skills-title">
+  <header class="sec-head">
+    <h2 id="skills-title"><span class="num">3.</span> Skills &amp; Certs</h2>
+    <a class="back" href="#home">F3 = Main menu</a>
+  </header>
+
+  <!-- ===== COMPONENT: SKILLS TABLE ===== -->
+  <div class="table-wrap">
+    <table class="skills">
+      <caption>Each skill is tied to a certification, a project above, or a course on my transcripts.</caption>
+      <thead><tr><th scope="col">Area</th><th scope="col">Skills</th><th scope="col">Evidence</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Networking</th><td>TCP/IP, OSI model, subnetting and VLSM, VLANs and trunking, NAT/PAT, ACLs, DHCP, serial WAN links</td><td>Project 02; Cisco Networking Level 2 (CCNA coursework)</td></tr>
+        <tr><th scope="row">Network design</th><td>Hierarchical core/distribution/access design, structured cabling (Cat6A, OM4 fiber), PoE, Wi-Fi AP placement, edge firewall</td><td>Project 01; CIS 4840</td></tr>
+        <tr><th scope="row">Network analysis</th><td>Wireshark, DNS</td><td>Wireshark Essential Training; CIS 3850</td></tr>
+        <tr><th scope="row">Security</th><td>Security fundamentals, risk management, threats and vulnerabilities, SIEM and IDS concepts, detection and response</td><td>CompTIA Security+; Google Cybersecurity; CIS 4370, CIS 4880</td></tr>
+        <tr><th scope="row">Security tools</th><td>Kali Linux</td><td>CIS 4380; NPower Security+ labs</td></tr>
+        <tr><th scope="row">Governance, risk &amp; compliance</th><td>Data classification, HIPAA Security Rule, NIST SP 800-60, 800-88 and 800-61, business continuity, BIA, RTO/RPO</td><td>Project 03; Project 04</td></tr>
+        <tr><th scope="row">Digital forensics</th><td>Forensic lab setup and evidence handling with VirtualBox and Kali</td><td>CIS 4380</td></tr>
+        <tr><th scope="row">Systems</th><td>Linux (Kali, Ubuntu, user management), Windows 11 Pro, Windows Server, VirtualBox, PC hardware build</td><td>CIS 3850, CIS 4100; SMC CS 40</td></tr>
+        <tr><th scope="row">Cloud</th><td>AWS architecture; EC2, VPC and subnets, Route 53, Apache</td><td>AWS Academy Cloud Architecting; CIS 3850</td></tr>
+        <tr><th scope="row">Programming &amp; scripting</th><td>Python, C, C++, Java, Visual Basic .NET</td><td>Google Automate Cybersecurity Tasks with Python; LinkedIn Learning Python; SMC CS 3, 50, 52, 20A, 55, 20B</td></tr>
+        <tr><th scope="row">Databases &amp; data</th><td>SQL, Oracle (DDL, joins, subqueries), database design, BI and Tableau</td><td>SMC CS 60; CIS 3050, CIS 4200, CIS 4250; LinkedIn Learning Oracle 19c and Tableau</td></tr>
+        <tr><th scope="row">Web</th><td>HTML, CSS</td><td>CIS 3610; Project 05</td></tr>
+        <tr><th scope="row">Project management</th><td>Agile, Microsoft Project, Planner, Teams, Slack, Figma</td><td>ISA certification; CIS 4860; LinkedIn Learning</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ===== COMPONENT: CERT ENTRIES =====
+       Certificate images go in images/certs/ (add an <img> inside a card when ready). -->
+  <h3 class="sub-head">Certifications</h3>
+  <ul class="certs row g-3">
+    <li class="col-12 col-md-6">
+      <div class="cert">
+        <h4>CompTIA Security+</h4>
+        <dl><dt>Issuer</dt><dd>CompTIA</dd><dt>Earned</dt><dd>Nov 2026</dd><dt>Verify</dt><dd><a href="https://www.credly.com/badges/011a75a7-e885-4966-ab84-f3cfa0d1a5f0/public_url">Credly badge</a></dd></dl>
+      </div>
+    </li>
+    <li class="col-12 col-md-6">
+      <div class="cert">
+        <h4>NPower Certificate of Achievement: Cybersecurity Program</h4>
+        <dl><dt>Issuer</dt><dd>NPower</dd><dt>Earned</dt><dd>Dec 2026</dd><dt>Verify</dt><dd><a href="https://credsverse.com/credentials/bfdf195b-c46b-4f23-9927-d06d1affbb37">Credential</a></dd></dl>
+      </div>
+    </li>
+    <li class="col-12 col-md-6">
+      <div class="cert">
+        <h4>Cisco Networking Level 2 (CCNA coursework)</h4>
+        <dl><dt>Issuer</dt><dd>AAA Institute</dd><dt>Earned</dt><dd>Oct 2026</dd><dt>Proof</dt><dd><a href="images/certs/cisco-networking-level-2.jpg">Certificate of completion</a></dd></dl>
+      </div>
+    </li>
+    <li class="col-12 col-md-6">
+      <div class="cert">
+        <h4>Google Cybersecurity Professional Certificate</h4>
+        <dl><dt>Issuer</dt><dd>Google / Coursera</dd><dt>Earned</dt><dd>Jul 2026</dd><dt>Verify</dt><dd><a href="https://coursera.org/share/689f205e6aeb394cd48fd350fe042b95">Coursera certificate</a></dd></dl>
+        <p>Linux, SQL, incident response.</p>
+      </div>
+    </li>
+    <li class="col-12 col-md-6">
+      <div class="cert">
+        <h4>Google Office of the CISO Institute: Cybersecurity Essentials</h4>
+        <dl><dt>Issuer</dt><dd>Google / Coursera</dd><dt>Earned</dt><dd>Aug 2026</dd><dt>Verify</dt><dd><a href="https://coursera.org/share/34c89afc94ec49842e2d36ae0b89cabe">Coursera certificate</a></dd></dl>
+      </div>
+    </li>
+    <li class="col-12 col-md-6">
+      <div class="cert">
+        <h4>ICCP Information Systems Analyst (ISA)</h4>
+        <dl><dt>Issuer</dt><dd>ICCP</dd><dt>Earned</dt><dd>Feb 2026</dd><dt>Proof</dt><dd><a href="images/certs/iccp-isa.jpg">Certificate</a></dd></dl>
+      </div>
+    </li>
+    <li class="col-12 col-md-6">
+      <div class="cert">
+        <h4>Wireshark Essential Training</h4>
+        <dl><dt>Issuer</dt><dd>LinkedIn Learning</dd><dt>Earned</dt><dd>Nov 2025</dd><dt>Proof</dt><dd><a href="images/certs/wireshark-essential-training.jpg">Certificate of completion</a></dd></dl>
+      </div>
+    </li>
+    <li class="col-12 col-md-6">
+      <div class="cert">
+        <h4>AWS Academy Graduate, Cloud Architecting</h4>
+        <dl><dt>Issuer</dt><dd>AWS Academy</dd><dt>Earned</dt><dd>Aug 2025</dd><dt>Verify</dt><dd><a href="https://www.credly.com/badges/5b48abc7-e994-4a29-927b-5d9bab97b1d2/public_url">Credly badge</a></dd></dl>
+      </div>
+    </li>
+    <li class="col-12 col-md-6">
+      <div class="cert in-progress">
+        <h4>Google IT Support Professional Certificate <span class="badge-ip">IN PROGRESS</span></h4>
+        <dl><dt>Issuer</dt><dd>Google / Coursera</dd><dt>Status</dt><dd>In progress</dd></dl>
+      </div>
+    </li>
+    <!-- Google AI Professional Certificate: issued by Coursera Dec 2026 (all 8 courses) -->
+    <li class="col-12">
+      <div class="cert">
+        <h4>Google AI Professional Certificate</h4>
+        <dl><dt>Issuer</dt><dd>Google / Coursera</dd><dt>Earned</dt><dd>December 2026</dd><dt>Verify</dt><dd><a href="https://coursera.org/share/9fbb36e46d729d9b3f33783e3d83995b">Coursera certificate</a></dd></dl>
+        <p>Eight hands-on courses on using generative AI responsibly in professional work. I practiced structured prompting, AI-assisted research and data analysis, writing and communication, and building and deploying simple apps with Google AI Studio, while checking AI outputs for accuracy and bias.</p>
+        <details class="more">
+          <summary>Show the 8 courses</summary>
+          <ol class="course-list">
+            <li>AI Fundamentals <span class="dim">Dec 4, 2026</span></li>
+            <li>AI for Brainstorming and Planning <span class="dim">Dec 4, 2026</span></li>
+            <li>AI for Research and Insights <span class="dim">Dec 5, 2026</span></li>
+            <li>AI for Writing and Communicating <span class="dim">Dec 8, 2026</span></li>
+            <li>AI for Content Creation <span class="dim">Dec 8, 2026</span></li>
+            <li>AI for Data Analysis <span class="dim">Dec 9, 2026</span></li>
+            <li>AI for App Building <span class="dim">Dec 9, 2026</span></li>
+            <li>AI for App Deployment <span class="dim">Dec 11, 2026</span></li>
+          </ol>
+        </details>
+      </div>
+    </li>
+  </ul>
+
+  <!-- ===== CURRENTLY LEARNING (#learning) =====
+       Not skills yet. Move an item up to the skills table only once I've used it hands-on. -->
+  <div class="panel" id="learning">
+    <span class="panel-title">Currently learning</span>
+    <ul class="learning">
+      <li>Microsoft Entra ID and Active Directory</li>
+      <li>SC-900: Microsoft Security, Compliance, and Identity Fundamentals</li>
+      <li>Google IT Support Professional Certificate</li>
+      <li>CCNA review</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================================================================
+     ===== EDUCATION (#education) =====
+     =================================================================== -->
+<section class="wrap" id="education" aria-labelledby="education-title">
+  <header class="sec-head">
+    <h2 id="education-title"><span class="num">4.</span> Education &amp; Training</h2>
+    <a class="back" href="#home">F3 = Main menu</a>
+  </header>
+  <div class="row g-4">
+    <div class="col-12 col-lg-6">
+      <!-- ===== COMPONENT: EDUCATION ENTRIES ===== -->
+      <div class="edu">
+        <h3>B.S. Computer Information Systems</h3>
+        <p>California State University, Los Angeles &middot; May 2026 &middot; GPA 3.82 &middot; Magna Cum Laude</p>
+      </div>
+      <div class="edu">
+        <h3>A.S. Computer Programming, with Honors</h3>
+        <p>Santa Monica College &middot; Dec 2024 &middot; GPA 3.53</p>
+      </div>
+      <div class="edu">
+        <h3>Certificate of Achievement, Computer Programming</h3>
+        <p>Santa Monica College &middot; Jun 2025</p>
+      </div>
+      <div class="edu">
+        <h3>NPower Cybersecurity Program</h3>
+        <p>NPower &middot; Los Angeles, CA &middot; Completed Dec 2026 &middot; <a href="https://credsverse.com/credentials/bfdf195b-c46b-4f23-9927-d06d1affbb37">Certificate of Achievement</a></p>
+      </div>
+    </div>
+    <div class="col-12 col-lg-6">
+      <div class="panel panel-tight">
+        <span class="panel-title">Relevant courses</span>
+        <ul class="courses">
+          <li>CIS 4840 Communications Systems</li>
+          <li>CIS 4880 Information Security</li>
+          <li>CIS 4380 Computer Forensics</li>
+          <li>CIS 4900 Capstone</li>
+          <li>CIS 3610 Web Design and Development</li>
+          <li>SMC CS 40 (operating systems)</li>
+          <li>SMC CS 60 (databases)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================
+     ===== EXPERIENCE (#experience) =====
+     =================================================================== -->
+<section class="wrap" id="experience" aria-labelledby="experience-title">
+  <header class="sec-head">
+    <h2 id="experience-title"><span class="num">5.</span> Experience</h2>
+    <a class="back" href="#home">F3 = Main menu</a>
+  </header>
+  <!-- ===== COMPONENT: JOB ENTRY ===== -->
+  <article class="panel">
+    <span class="panel-title">Aug 2020 to Mar 2023</span>
+    <h3>Logistics &amp; Operations Coordinator</h3>
+    <p class="meta">Lumiere Vintage Furniture &middot; Los Angeles, CA &middot; Full-time</p>
+    <div class="field">
+      <ul>
+        <li>I was the only first point of contact for vendor and customer issues for 2+ years, triaging each request by urgency and escalating it with full documentation.</li>
+        <li>I kept asset and inventory records accurate across several tracking systems by auditing entries for discrepancies and correcting them.</li>
+        <li>I wrote standard operating procedures for recurring workflows so the team had a repeatable process.</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<!-- ===================================================================
+     ===== SERVICE RECORD (#service) =====
+     FS duties only (galley supervision, supply records). No IT work implied. No identifiable
+     shipmates or sensitive operations in photos.
+     =================================================================== -->
+<section class="wrap" id="service" aria-labelledby="service-title">
+  <header class="sec-head">
+    <h2 id="service-title"><span class="num">6.</span> Service Record</h2>
+    <a class="back" href="#home">F3 = Main menu</a>
+  </header>
+  <div class="row g-4">
+    <div class="col-12 col-lg-8">
+      <p class="lead"><strong>U.S. Coast Guard</strong>, Aug 2007 to Nov 2015 &middot; Food Service Specialist (FS), Petty Officer 2nd Class (E-5) &middot; Honorable Discharge</p>
+      <p>I served 8 years across 3 duty stations, including 2 cutters. On Bering Sea, Eastern Pacific and Atlantic drug interdiction, and high-seas driftnet patrols, I supervised galley staff and kept supply records. I earned 4 types of commendations, including the Commandant's Letter of Commendation 3 times.</p>
+
+      <!-- ===== COMPONENT: TIMELINE ENTRIES ===== -->
+      <ul class="timeline">
+        <li class="tl"><span class="when">Cutter &middot; Honolulu</span><div><h3>USCGC Jarvis (WHEC-725)</h3></div></li>
+        <li class="tl"><span class="when">Shore unit</span><div><h3>Base Miami Beach</h3></div></li>
+        <li class="tl"><span class="when">Cutter &middot; Charleston</span><div><h3>USCGC Hamilton (WMSL-753)</h3></div></li>
+      </ul>
+
+      <div class="field">
+        <h4>Awards</h4>
+        <ul class="awards">
+          <li>Coast Guard Unit Commendation (2)</li>
+          <li>Meritorious Unit Commendation (2)</li>
+          <li>Meritorious Team Commendation (3)</li>
+          <li>Commandant's Letter of Commendation (3)</li>
+          <li>Sea Service Ribbon</li>
+          <li>Good Conduct Medal</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-12 col-lg-4">
+      <div class="row g-3">
+        <div class="col-6 col-lg-12">
+          <figure class="fig photo">
+            <img src="images/uscg-portrait.jpg" width="480" height="617" loading="lazy" alt="David Ocariz in Coast Guard dress uniform in front of a U.S. flag">
+            <figcaption>Boot camp portrait.</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-lg-12">
+          <figure class="fig photo">
+            <img src="images/uscg-heavy-seas.jpg" width="603" height="436" loading="lazy" alt="Heavy seas seen over the bow of a Coast Guard cutter on patrol">
+            <figcaption>Heavy seas over the bow on patrol. Photo by a shipmate.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================
+     ===== CONTACT (#contact) =====
+     =================================================================== -->
+<section class="wrap" id="contact" aria-labelledby="contact-title">
+  <header class="sec-head">
+    <h2 id="contact-title"><span class="num">7.</span> Contact</h2>
+    <a class="back" href="#home">F3 = Main menu</a>
+  </header>
+  <!-- ===== COMPONENT: CONTACT LIST =====
+       Email, LinkedIn, GitHub and résumé links. -->
+  <ul class="contact">
+    <li><span class="k">Location</span><span>Los Angeles, CA</span></li>
+    <li><span class="k">Email</span><span><a href="mailto:d.ocariz@yahoo.com">d.ocariz@yahoo.com</a></span></li>
+    <li><span class="k">LinkedIn</span><span><a href="https://www.linkedin.com/in/david-ocariz">linkedin.com/in/david-ocariz</a></span></li>
+    <li><span class="k">GitHub</span><span><a href="https://github.com/davidocariz">github.com/davidocariz</a></span></li>
+    <li><span class="k">R&eacute;sum&eacute;</span><span><a href="resume/David-Ocariz-Resume.pdf" type="application/pdf">Download PDF</a></span></li>
+  </ul>
+</section>
+
+</main>
+
+<!-- ===================================================================
+     ===== COMPONENT: STATUS BAR =====
+     =================================================================== -->
+<footer class="status" aria-label="Quick links">
+  <a href="#home">F3=Menu</a>
+  <a href="#projects" class="hide-sm">F2=Projects</a>
+  <a href="resume/David-Ocariz-Resume.pdf">F6=R&eacute;sum&eacute;</a>
+  <a href="#contact">F12=Contact</a>
+  <span class="right hide-sm" aria-hidden="true">READY</span>
+</footer>
+
+</body>
+</html>
